@@ -1,6 +1,7 @@
 [
   {
     "video_id": "euPXmovFe2E",
+    "type": "short",
     "title": "The most dangerous animal in Minecraft savannahs!  #homestead #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -9,16 +10,8 @@
     "thumbnail": "https://i.ytimg.com/vi/euPXmovFe2E/hqdefault.jpg"
   },
   {
-    "video_id": "w4aihpYp8Fw",
-    "title": "Playing Deltarune For The First Time!",
-    "channel_name": "Vexi",
-    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
-    "published": "2026-12-13T19:06:33+00:00",
-    "url": "https://www.youtube.com/watch?v=w4aihpYp8Fw",
-    "thumbnail": "https://i.ytimg.com/vi/w4aihpYp8Fw/hqdefault.jpg"
-  },
-  {
     "video_id": "g_9T4C74fZc",
+    "type": "short",
     "title": "Exploring a mysterious Minecraft temple!  #homestead #minecraft #minecraftbeauty",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -28,6 +21,7 @@
   },
   {
     "video_id": "Xn7fQZe51yw",
+    "type": "short",
     "title": "Is This a Win?  #minecraft #calm #relaxing",
     "channel_name": "Sarah Shadows",
     "channel_id": "UCwQ8JmuCN6yI_1r3W28ydKA",
@@ -37,6 +31,7 @@
   },
   {
     "video_id": "YxwJ88ddoBA",
+    "type": "short",
     "title": "Take a Little Break  #minecraft #calm #relaxing",
     "channel_name": "Sarah Shadows",
     "channel_id": "UCwQ8JmuCN6yI_1r3W28ydKA",
@@ -46,6 +41,7 @@
   },
   {
     "video_id": "ySaBiwedsL4",
+    "type": "short",
     "title": "Finding wild kiwi birds in Minecraft!  #homestead #minecraft #minecraftbeauty",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -55,6 +51,7 @@
   },
   {
     "video_id": "hovIzZOg9bM",
+    "type": "short",
     "title": "Why you need Tom's Simple Storage mod!  #homestead #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -64,6 +61,7 @@
   },
   {
     "video_id": "PP2tpCQsFA4",
+    "type": "short",
     "title": "Santa CANNOT aim bro #minecraft #hypixel #commentarygameplay",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -73,6 +71,7 @@
   },
   {
     "video_id": "1M2CO4_2D9o",
+    "type": "short",
     "title": "Why Is EVERYTHING STEVE",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -82,6 +81,7 @@
   },
   {
     "video_id": "UNAZsde-gME",
+    "type": "short",
     "title": "I AM Not Immune",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -91,6 +91,7 @@
   },
   {
     "video_id": "T4r4U790EC8",
+    "type": "video",
     "title": "Grown Man Steals From Children While Teaching You About Studying",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -100,6 +101,7 @@
   },
   {
     "video_id": "tjyuA2VX7nA",
+    "type": "short",
     "title": "I was so panicked... #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -109,6 +111,7 @@
   },
   {
     "video_id": "4ClrHp90Qfs",
+    "type": "video",
     "title": "A very perilous adventure! ~HomeStead Ep. 8 ~ Cozy Modded Minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -118,6 +121,7 @@
   },
   {
     "video_id": "8oAYCJd_QUA",
+    "type": "video",
     "title": "The Deep Freeze is Here",
     "channel_name": "Sarah Shadows",
     "channel_id": "UCwQ8JmuCN6yI_1r3W28ydKA",
@@ -127,6 +131,7 @@
   },
   {
     "video_id": "FDJeqELiem8",
+    "type": "video",
     "title": "First Team To Get All New Blocks Wins!! ~Scavenger Hunt On Minecraft~",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -136,6 +141,7 @@
   },
   {
     "video_id": "B7pIZkJSRo8",
+    "type": "video",
     "title": "Can a Disabled Pug Beat The Ender Dragon?",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -144,16 +150,8 @@
     "thumbnail": "https://i.ytimg.com/vi/B7pIZkJSRo8/hqdefault.jpg"
   },
   {
-    "video_id": "atLVnFB18oo",
-    "title": "ColaventSMP Day3",
-    "channel_name": "Ghost",
-    "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
-    "published": "2026-12-08T07:42:52+00:00",
-    "url": "https://www.youtube.com/watch?v=atLVnFB18oo",
-    "thumbnail": "https://i.ytimg.com/vi/atLVnFB18oo/hqdefault.jpg"
-  },
-  {
     "video_id": "0rMA4kXr140",
+    "type": "short",
     "title": "The first disability...  #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -163,6 +161,7 @@
   },
   {
     "video_id": "tibro2Jd11A",
+    "type": "short",
     "title": "This Might Be The Worst Disability in this mod",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -172,6 +171,7 @@
   },
   {
     "video_id": "OM4Lu3Gnh7I",
+    "type": "short",
     "title": "Nah I'm goated  #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -181,6 +181,7 @@
   },
   {
     "video_id": "kB1h7H_n2u4",
+    "type": "video",
     "title": "I Built a Beautiful Barn in my Forever World",
     "channel_name": "Sarah Shadows",
     "channel_id": "UCwQ8JmuCN6yI_1r3W28ydKA",
@@ -189,16 +190,8 @@
     "thumbnail": "https://i.ytimg.com/vi/kB1h7H_n2u4/hqdefault.jpg"
   },
   {
-    "video_id": "aA3SUHOgMW8",
-    "title": "Playing Among Us With the best Youtubers!",
-    "channel_name": "Vexi",
-    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
-    "published": "2026-12-06T11:06:49+00:00",
-    "url": "https://www.youtube.com/watch?v=aA3SUHOgMW8",
-    "thumbnail": "https://i.ytimg.com/vi/aA3SUHOgMW8/hqdefault.jpg"
-  },
-  {
     "video_id": "PoJAtGpBJys",
+    "type": "short",
     "title": "Hope you'll enjoy the video (link on the comments) #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -208,6 +201,7 @@
   },
   {
     "video_id": "XcDyS0x38Qk",
+    "type": "short",
     "title": "My Minecraft 100 days challenge ended in disaster....  #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -217,6 +211,7 @@
   },
   {
     "video_id": "m0HbxhCexRM",
+    "type": "video",
     "title": "Minecraft But We Have Disabilities...",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -226,6 +221,7 @@
   },
   {
     "video_id": "HTXXb50j9VI",
+    "type": "short",
     "title": "Worst nether trip ever!!   #minecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -234,16 +230,8 @@
     "thumbnail": "https://i.ytimg.com/vi/HTXXb50j9VI/hqdefault.jpg"
   },
   {
-    "video_id": "cCsuNOlosvk",
-    "title": "ColaventSMP Day2",
-    "channel_name": "Ghost",
-    "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
-    "published": "2026-12-05T05:23:15+00:00",
-    "url": "https://www.youtube.com/watch?v=cCsuNOlosvk",
-    "thumbnail": "https://i.ytimg.com/vi/cCsuNOlosvk/hqdefault.jpg"
-  },
-  {
     "video_id": "SoUIS8GlVFI",
+    "type": "video",
     "title": "Returning to the Ancient City in Search of Loot",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -253,6 +241,7 @@
   },
   {
     "video_id": "zTyxpcpHxPQ",
+    "type": "video",
     "title": "Minecraft...but we're disabled!",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -261,16 +250,8 @@
     "thumbnail": "https://i.ytimg.com/vi/zTyxpcpHxPQ/hqdefault.jpg"
   },
   {
-    "video_id": "Rz3h6arzXMc",
-    "title": "ColaventSMP Day1",
-    "channel_name": "Ghost",
-    "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
-    "published": "2026-12-04T04:56:08+00:00",
-    "url": "https://www.youtube.com/watch?v=Rz3h6arzXMc",
-    "thumbnail": "https://i.ytimg.com/vi/Rz3h6arzXMc/hqdefault.jpg"
-  },
-  {
     "video_id": "zpWT24N5QaM",
+    "type": "video",
     "title": "GoopSMP ep1 (short version)",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -280,6 +261,7 @@
   },
   {
     "video_id": "dq53reVF83Y",
+    "type": "short",
     "title": "I spent 100 days in Minecraft ice caves!",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -288,16 +270,8 @@
     "thumbnail": "https://i.ytimg.com/vi/dq53reVF83Y/hqdefault.jpg"
   },
   {
-    "video_id": "TPNZ1Lq1sOw",
-    "title": "Join me in the fog!",
-    "channel_name": "Ghost",
-    "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
-    "published": "2026-12-03T03:02:25+00:00",
-    "url": "https://www.youtube.com/watch?v=TPNZ1Lq1sOw",
-    "thumbnail": "https://i.ytimg.com/vi/TPNZ1Lq1sOw/hqdefault.jpg"
-  },
-  {
     "video_id": "DtOz7hu4wqg",
+    "type": "short",
     "title": "Day 108 of Placing slime per sub till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -307,6 +281,7 @@
   },
   {
     "video_id": "30OsOensQ2M",
+    "type": "video",
     "title": "I spent 100 days in the ICE CAVES!! ~ Cozy minecraft challenge ~ Ice Caves Snapshot",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -316,6 +291,7 @@
   },
   {
     "video_id": "5UdXRRKkIlM",
+    "type": "video",
     "title": "Trying To Beat Minecraft But I'm......Disabled?",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -325,6 +301,7 @@
   },
   {
     "video_id": "fwPmbszcJEk",
+    "type": "video",
     "title": "Minecraft But We're Disabled???",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -334,6 +311,7 @@
   },
   {
     "video_id": "dDSEG_hAlzw",
+    "type": "short",
     "title": "I've been playing on this world for 500 days!  #homestead #minecraft #moddedminecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -343,6 +321,7 @@
   },
   {
     "video_id": "tnQOU2LyWqQ",
+    "type": "short",
     "title": "Day 107 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -352,6 +331,7 @@
   },
   {
     "video_id": "XgefT5rFLAA",
+    "type": "short",
     "title": "Build vs Inspiration!  #homestead #minecraft #moddedminecraft",
     "channel_name": "Midnightmeow22",
     "channel_id": "UC114BANqUspdSVJ1xncEvyw",
@@ -361,6 +341,7 @@
   },
   {
     "video_id": "P41scmPQsFQ",
+    "type": "short",
     "title": "I hurt a dragon's feelings in modded minecraft?",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -370,6 +351,7 @@
   },
   {
     "video_id": "jcGZcdXEb0w",
+    "type": "short",
     "title": "Glitch by daylight #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -379,6 +361,7 @@
   },
   {
     "video_id": "TTWokTglcxo",
+    "type": "short",
     "title": "Day 106 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -388,6 +371,7 @@
   },
   {
     "video_id": "8Y2bxgKcayI",
+    "type": "short",
     "title": "Why did you have to point out the flags!! #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -397,6 +381,7 @@
   },
   {
     "video_id": "r9r7WuuCtgI",
+    "type": "short",
     "title": "Well now I feel bad.... #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -406,6 +391,7 @@
   },
   {
     "video_id": "HGjiSgyP8c0",
+    "type": "short",
     "title": "Get away from THE PALLET #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -415,6 +401,7 @@
   },
   {
     "video_id": "yEvwZR7ybQE",
+    "type": "short",
     "title": "I'll sing! Let me live! #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -424,6 +411,7 @@
   },
   {
     "video_id": "-E4KduH3Ylg",
+    "type": "short",
     "title": "Toilet time! # #deadbydaylight",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -432,7 +420,18 @@
     "thumbnail": "https://i.ytimg.com/vi/-E4KduH3Ylg/hqdefault.jpg"
   },
   {
+    "video_id": "4kc2sy-a8GU",
+    "type": "short",
+    "title": "My Village!  #homestead #minecraft #moddedminecraft",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-29T07:00:39+00:00",
+    "url": "https://www.youtube.com/shorts/4kc2sy-a8GU",
+    "thumbnail": "https://i.ytimg.com/vi/4kc2sy-a8GU/hqdefault.jpg"
+  },
+  {
     "video_id": "kLsYAiNkpss",
+    "type": "video",
     "title": "FUNNY SNAKE WOMAN GO BRRRR || Castlevania: Belmont's Curse",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -442,6 +441,7 @@
   },
   {
     "video_id": "F1KRfMkOTOQ",
+    "type": "short",
     "title": "Watch my newest video to find out what it looks like!",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -451,6 +451,7 @@
   },
   {
     "video_id": "N-_NC1oCfps",
+    "type": "video",
     "title": "Transforming empty building to a SUPER cozy tavern! |Homestead episode #3",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -460,6 +461,7 @@
   },
   {
     "video_id": "VpSXTiDi6ps",
+    "type": "short",
     "title": "Day 105 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -468,7 +470,18 @@
     "thumbnail": "https://i.ytimg.com/vi/VpSXTiDi6ps/hqdefault.jpg"
   },
   {
+    "video_id": "uThBBW92o-U",
+    "type": "short",
+    "title": "If you want to be featured, suggest a recipe below a video!  #homestead #minecraft #moddedminecraft",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-28T07:00:26+00:00",
+    "url": "https://www.youtube.com/shorts/uThBBW92o-U",
+    "thumbnail": "https://i.ytimg.com/vi/uThBBW92o-U/hqdefault.jpg"
+  },
+  {
     "video_id": "ZaQWQRxJI2Y",
+    "type": "video",
     "title": "Playing some minecraft servers 3",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -478,6 +491,7 @@
   },
   {
     "video_id": "1LR3rrpnsFQ",
+    "type": "video",
     "title": "Minecraft's Next Up and Coming Content Creation SMP (applications Closed)",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -487,6 +501,7 @@
   },
   {
     "video_id": "F4xuUe-sibI",
+    "type": "video",
     "title": "A Cozy Start to my Forever World",
     "channel_name": "Sarah Shadows",
     "channel_id": "UCwQ8JmuCN6yI_1r3W28ydKA",
@@ -496,6 +511,7 @@
   },
   {
     "video_id": "uS-VOnOhFjc",
+    "type": "short",
     "title": "Day 104 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -505,6 +521,7 @@
   },
   {
     "video_id": "Cgv_t0Xjkks",
+    "type": "short",
     "title": "the COZIEST hobbit hole EVER! #minecraft #minecraftbuilding",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -513,7 +530,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Cgv_t0Xjkks/hqdefault.jpg"
   },
   {
+    "video_id": "x5gAZBrK1ew",
+    "type": "short",
+    "title": "Train time! Train time!!  #homestead #minecraft #moddedminecraft",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-27T07:00:20+00:00",
+    "url": "https://www.youtube.com/shorts/x5gAZBrK1ew",
+    "thumbnail": "https://i.ytimg.com/vi/x5gAZBrK1ew/hqdefault.jpg"
+  },
+  {
     "video_id": "UU0P7j_r1XQ",
+    "type": "video",
     "title": "Playing on the new map on DBD! 3",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -523,6 +551,7 @@
   },
   {
     "video_id": "YGRcQMmRrTo",
+    "type": "video",
     "title": "THE GIGA QUEEN ROBOT (DELTARUNE CH2)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -532,6 +561,7 @@
   },
   {
     "video_id": "yMS6U6pNv1A",
+    "type": "short",
     "title": "Three Tiers of Minecraft Airship | Immersive Aircraft Mod  #minecraft",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -541,6 +571,7 @@
   },
   {
     "video_id": "T1undTBbQtU",
+    "type": "short",
     "title": "Shorts SMP Part 1 \ud83c\udfe1",
     "channel_name": "Swraithe",
     "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
@@ -550,6 +581,7 @@
   },
   {
     "video_id": "Dpc7BZp4ZLk",
+    "type": "short",
     "title": "background music doesn't fit the situation",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -559,6 +591,7 @@
   },
   {
     "video_id": "gmtpHMXnucs",
+    "type": "short",
     "title": "it was so ugly it had to go \ud83d\udc94",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -568,6 +601,7 @@
   },
   {
     "video_id": "QGn1hr0Uxs4",
+    "type": "video",
     "title": "Trying out the new killer and map on Dead By Daylight!",
     "channel_name": "Ghost",
     "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
@@ -576,7 +610,18 @@
     "thumbnail": "https://i.ytimg.com/vi/QGn1hr0Uxs4/hqdefault.jpg"
   },
   {
+    "video_id": "GryCXkvTvDc",
+    "type": "video",
+    "title": "How to build a Hot Air Balloon in Minecraft!",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-25T19:00:35+00:00",
+    "url": "https://www.youtube.com/watch?v=GryCXkvTvDc",
+    "thumbnail": "https://i.ytimg.com/vi/GryCXkvTvDc/hqdefault.jpg"
+  },
+  {
     "video_id": "pY_e8XgXh-I",
+    "type": "short",
     "title": "dva edit!! | check out my streams on twitch and tiktok nebularine_ow!!",
     "channel_name": "Clover",
     "channel_id": "UCIFSqgZJlcLAkBL9WyuRXtg",
@@ -586,6 +631,7 @@
   },
   {
     "video_id": "lo5e_2VEu_g",
+    "type": "short",
     "title": "Knights vs Bosses | Flashback Mod #minecraft #minecraftcinematic",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -594,7 +640,18 @@
     "thumbnail": "https://i.ytimg.com/vi/lo5e_2VEu_g/hqdefault.jpg"
   },
   {
+    "video_id": "oFj2S_6RxiQ",
+    "type": "video",
+    "title": "First Time Streaming Minecraft!",
+    "channel_name": "Ghost",
+    "channel_id": "UCoaj5rgvw_SeS-gGJpKfe4g",
+    "published": "2026-11-24T23:44:26+00:00",
+    "url": "https://www.youtube.com/watch?v=oFj2S_6RxiQ",
+    "thumbnail": "https://i.ytimg.com/vi/oFj2S_6RxiQ/hqdefault.jpg"
+  },
+  {
     "video_id": "dQv_qwsVAtc",
+    "type": "short",
     "title": "64 is not the limit?",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -604,6 +661,7 @@
   },
   {
     "video_id": "rgbfXDvq6SU",
+    "type": "short",
     "title": "Day 103 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -613,6 +671,7 @@
   },
   {
     "video_id": "I3M2OqIaVmo",
+    "type": "video",
     "title": "TAVERN TIME!!!| Homestead #2",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -622,6 +681,7 @@
   },
   {
     "video_id": "aYIEK8Wtb54",
+    "type": "short",
     "title": "102 of Placing slime per sub till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -631,6 +691,7 @@
   },
   {
     "video_id": "8bB7YnrXDE4",
+    "type": "short",
     "title": "I wasn't supposed to do that... #minecraft",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -640,6 +701,7 @@
   },
   {
     "video_id": "Ma-So2Y2C6s",
+    "type": "short",
     "title": "Day 101 of Placing slime per sub till I fill a chunk in minecraft. #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -648,25 +710,8 @@
     "thumbnail": "https://i.ytimg.com/vi/Ma-So2Y2C6s/hqdefault.jpg"
   },
   {
-    "video_id": "wYIvYVetWiE",
-    "title": "Trying to be rich in Panda Survival",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-22T03:50:16+00:00",
-    "url": "https://www.youtube.com/watch?v=wYIvYVetWiE",
-    "thumbnail": "https://i.ytimg.com/vi/wYIvYVetWiE/hqdefault.jpg"
-  },
-  {
-    "video_id": "ncmjP6bhJ-s",
-    "title": "Trying to be rich in Panda Survival (Portrait)",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-22T03:49:52+00:00",
-    "url": "https://www.youtube.com/watch?v=ncmjP6bhJ-s",
-    "thumbnail": "https://i.ytimg.com/vi/ncmjP6bhJ-s/hqdefault.jpg"
-  },
-  {
     "video_id": "11EYh-FDvGE",
+    "type": "video",
     "title": "My Professors Turned Lectures Into DnD",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -675,16 +720,8 @@
     "thumbnail": "https://i.ytimg.com/vi/11EYh-FDvGE/hqdefault.jpg"
   },
   {
-    "video_id": "JvOuCVxEB6E",
-    "title": "The Beginning Of Hardcore Minecraft! Day 1",
-    "channel_name": "Vexi",
-    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
-    "published": "2026-11-21T23:38:16+00:00",
-    "url": "https://www.youtube.com/watch?v=JvOuCVxEB6E",
-    "thumbnail": "https://i.ytimg.com/vi/JvOuCVxEB6E/hqdefault.jpg"
-  },
-  {
     "video_id": "b_RnAwsvgMM",
+    "type": "short",
     "title": "Pretty peaceful valley... #minecraft #bestminecraftclips",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -694,6 +731,7 @@
   },
   {
     "video_id": "2NYJKjx3uAA",
+    "type": "short",
     "title": "Minecraft Feels Like a Movie Sometimes",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -703,6 +741,7 @@
   },
   {
     "video_id": "h-Xz7Z-qwZg",
+    "type": "short",
     "title": "This Is What Chat Puts Me Through...... #gta #gta5 #gaming #gamingshorts #gamingvideos #shorts",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -712,6 +751,7 @@
   },
   {
     "video_id": "e5KuLngN8Pk",
+    "type": "short",
     "title": "Jumpscared by me own car......#gta #gta5 #gaming #shorts #streamer #livestream #live #gtaonline",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -721,6 +761,7 @@
   },
   {
     "video_id": "dgKjNB138cE",
+    "type": "short",
     "title": "Day 100 of Placing slime per subscriber till I fill a chunk in minecraft #minecraft #viral #shorts",
     "channel_name": "Vexi",
     "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
@@ -730,6 +771,7 @@
   },
   {
     "video_id": "f3Pw2ZwdgYw",
+    "type": "short",
     "title": "Best Minecraft Shaders  #minecraft",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -739,6 +781,7 @@
   },
   {
     "video_id": "CT9WfMf8R-4",
+    "type": "short",
     "title": "He looks pretty weak, no? #minecraft #bestminecraftclips",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -748,6 +791,7 @@
   },
   {
     "video_id": "O2mmivPW7lw",
+    "type": "video",
     "title": "I Played \"Terraria\" in Minecraft... And Upset a Giant Dragon",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -757,6 +801,7 @@
   },
   {
     "video_id": "rMohpZVnJNg",
+    "type": "short",
     "title": "huh",
     "channel_name": "Swraithe",
     "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
@@ -766,6 +811,7 @@
   },
   {
     "video_id": "LwnKD24nUPY",
+    "type": "short",
     "title": "The White Room Below the Forest #minecraft #horror #horrorstories",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -774,16 +820,18 @@
     "thumbnail": "https://i.ytimg.com/vi/LwnKD24nUPY/hqdefault.jpg"
   },
   {
-    "video_id": "zT2emza8PVA",
-    "title": "SchoolRP Minecraft",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-20T03:55:56+00:00",
-    "url": "https://www.youtube.com/watch?v=zT2emza8PVA",
-    "thumbnail": "https://i.ytimg.com/vi/zT2emza8PVA/hqdefault.jpg"
+    "video_id": "lW8S96LVx3M",
+    "type": "video",
+    "title": "I TRANSFORMED this area! ~ HomeStead Ep. 7 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-18T19:00:17+00:00",
+    "url": "https://www.youtube.com/watch?v=lW8S96LVx3M",
+    "thumbnail": "https://i.ytimg.com/vi/lW8S96LVx3M/hqdefault.jpg"
   },
   {
     "video_id": "ANg_nd-o96w",
+    "type": "video",
     "title": "Honest Hearts: The Beginning | Official Trailer",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -792,25 +840,8 @@
     "thumbnail": "https://i.ytimg.com/vi/ANg_nd-o96w/hqdefault.jpg"
   },
   {
-    "video_id": "2jPSn7IA64M",
-    "title": "\ud83d\udfe0minecraft hoplite \ud83d\udfe0",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-18T01:33:09+00:00",
-    "url": "https://www.youtube.com/watch?v=2jPSn7IA64M",
-    "thumbnail": "https://i.ytimg.com/vi/2jPSn7IA64M/hqdefault.jpg"
-  },
-  {
-    "video_id": "JboS3dOoaa4",
-    "title": "Hopelite with a friend",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-18T01:25:04+00:00",
-    "url": "https://www.youtube.com/watch?v=JboS3dOoaa4",
-    "thumbnail": "https://i.ytimg.com/vi/JboS3dOoaa4/hqdefault.jpg"
-  },
-  {
     "video_id": "U5UJOf8EVQQ",
+    "type": "short",
     "title": "I was Day 10 in the 100 Players Challenge",
     "channel_name": "Swraithe",
     "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
@@ -820,6 +851,7 @@
   },
   {
     "video_id": "V8-XOklnUTs",
+    "type": "video",
     "title": "Building a Create Elevator Down to Bedrock",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -829,6 +861,7 @@
   },
   {
     "video_id": "siDAEWJcukM",
+    "type": "video",
     "title": "I hate college",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -837,7 +870,48 @@
     "thumbnail": "https://i.ytimg.com/vi/siDAEWJcukM/hqdefault.jpg"
   },
   {
+    "video_id": "pFbG5MLFK8I",
+    "type": "short",
+    "title": "Day 99 of Placing slime per sub till I fill a chunk in minecraft #minecraft #viral #shorts",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-14T21:56:07+00:00",
+    "url": "https://www.youtube.com/shorts/pFbG5MLFK8I",
+    "thumbnail": "https://i.ytimg.com/vi/pFbG5MLFK8I/hqdefault.jpg"
+  },
+  {
+    "video_id": "RJCSmhwQwdk",
+    "type": "video",
+    "title": "I Built a Library In My Forever World [PT.5]",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-14T16:00:04+00:00",
+    "url": "https://www.youtube.com/watch?v=RJCSmhwQwdk",
+    "thumbnail": "https://i.ytimg.com/vi/RJCSmhwQwdk/hqdefault.jpg"
+  },
+  {
+    "video_id": "y6dqGP0NwDo",
+    "type": "short",
+    "title": "Day 98 of Placing slime per sub till I fill a chunk in minecraft #minecraft #shorts #viral",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-13T07:56:33+00:00",
+    "url": "https://www.youtube.com/shorts/y6dqGP0NwDo",
+    "thumbnail": "https://i.ytimg.com/vi/y6dqGP0NwDo/hqdefault.jpg"
+  },
+  {
+    "video_id": "LXtQvtGOdWQ",
+    "type": "short",
+    "title": "Day 97 of Placing slime per sub till I fill a chunk in minecraft #minecraft #viral #shorts",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-12T07:55:50+00:00",
+    "url": "https://www.youtube.com/shorts/LXtQvtGOdWQ",
+    "thumbnail": "https://i.ytimg.com/vi/LXtQvtGOdWQ/hqdefault.jpg"
+  },
+  {
     "video_id": "W2Os7xPdh7A",
+    "type": "short",
     "title": "\"Legendary Sword\"  #minecraft #nothingimposibleinthisworld #minecraftmemes",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -846,7 +920,38 @@
     "thumbnail": "https://i.ytimg.com/vi/W2Os7xPdh7A/hqdefault.jpg"
   },
   {
+    "video_id": "ZARfeYf_Fjo",
+    "type": "video",
+    "title": "Time for TRAINS!! ~ HomeStead Ep. 6 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-11T19:00:28+00:00",
+    "url": "https://www.youtube.com/watch?v=ZARfeYf_Fjo",
+    "thumbnail": "https://i.ytimg.com/vi/ZARfeYf_Fjo/hqdefault.jpg"
+  },
+  {
+    "video_id": "EaPfjiK_SqA",
+    "type": "short",
+    "title": "Day 96 if Placing slime per sub till I fill a chunk in minecraft #minecraft #shorts #viral",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-10T15:55:35+00:00",
+    "url": "https://www.youtube.com/shorts/EaPfjiK_SqA",
+    "thumbnail": "https://i.ytimg.com/vi/EaPfjiK_SqA/hqdefault.jpg"
+  },
+  {
+    "video_id": "b-i26BU1IV4",
+    "type": "short",
+    "title": "Day 95 of Placing slime per sub till I fill a chunk in minecraft #minecraft #shorts #viral",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-11-09T08:00:34+00:00",
+    "url": "https://www.youtube.com/shorts/b-i26BU1IV4",
+    "thumbnail": "https://i.ytimg.com/vi/b-i26BU1IV4/hqdefault.jpg"
+  },
+  {
     "video_id": "Vck7d2LD60A",
+    "type": "short",
     "title": "Moment in the Overworld | First Minecraft Cinematic #minecraft #minecraftcinematic #shortfilm",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -856,6 +961,7 @@
   },
   {
     "video_id": "G-NkPk87odE",
+    "type": "short",
     "title": "Hitting On a Skeleton Was a Mistake!? #minecraft #minecraftcinematic #shortfilm",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -865,6 +971,7 @@
   },
   {
     "video_id": "-atE0lLTaOA",
+    "type": "video",
     "title": "Hitting On a Skeleton Was a Mistake?! | Minecraft Film",
     "channel_name": "TangibleUltron",
     "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
@@ -873,7 +980,28 @@
     "thumbnail": "https://i.ytimg.com/vi/-atE0lLTaOA/hqdefault.jpg"
   },
   {
+    "video_id": "9RJyu57zaVI",
+    "type": "short",
+    "title": "Don't Jump | Minecraft Cinematic #minecraft #minecraftcinematic #shortfilm",
+    "channel_name": "TangibleUltron",
+    "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
+    "published": "2026-11-08T09:50:58+00:00",
+    "url": "https://www.youtube.com/shorts/9RJyu57zaVI",
+    "thumbnail": "https://i.ytimg.com/vi/9RJyu57zaVI/hqdefault.jpg"
+  },
+  {
+    "video_id": "go6eh6BsbgQ",
+    "type": "video",
+    "title": "Don't Jump | Minecraft Short Film",
+    "channel_name": "TangibleUltron",
+    "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
+    "published": "2026-11-06T19:58:33+00:00",
+    "url": "https://www.youtube.com/watch?v=go6eh6BsbgQ",
+    "thumbnail": "https://i.ytimg.com/vi/go6eh6BsbgQ/hqdefault.jpg"
+  },
+  {
     "video_id": "AYFjkUHTr6Q",
+    "type": "video",
     "title": "SPAMTON NEO IS NIGHTMARE FUEL (DELTARUNE CH2)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -883,6 +1011,7 @@
   },
   {
     "video_id": "ey7v_4VR8XQ",
+    "type": "video",
     "title": "WE ARE BACK! | Homestead 2.0",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -891,43 +1020,58 @@
     "thumbnail": "https://i.ytimg.com/vi/ey7v_4VR8XQ/hqdefault.jpg"
   },
   {
-    "video_id": "1tygdRBVZdg",
-    "title": "SchoolRP Minecraft",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-04T05:39:31+00:00",
-    "url": "https://www.youtube.com/watch?v=1tygdRBVZdg",
-    "thumbnail": "https://i.ytimg.com/vi/1tygdRBVZdg/hqdefault.jpg"
+    "video_id": "_vFWh6mBgps",
+    "type": "video",
+    "title": "Moment in the Overworld: A Minecraft Film",
+    "channel_name": "TangibleUltron",
+    "channel_id": "UCfIpAzHVyNVGv92GqBKfDQg",
+    "published": "2026-11-05T13:17:16+00:00",
+    "url": "https://www.youtube.com/watch?v=_vFWh6mBgps",
+    "thumbnail": "https://i.ytimg.com/vi/_vFWh6mBgps/hqdefault.jpg"
   },
   {
-    "video_id": "j2HW8X96nzs",
-    "title": "SchoolRP Minecraft (Portrait)",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-11-04T05:34:06+00:00",
-    "url": "https://www.youtube.com/watch?v=j2HW8X96nzs",
-    "thumbnail": "https://i.ytimg.com/vi/j2HW8X96nzs/hqdefault.jpg"
+    "video_id": "gnxXQw1GHkI",
+    "type": "video",
+    "title": "Bringing this place to LIFE!! ~ HomeStead Ep. 5 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-11-04T19:00:11+00:00",
+    "url": "https://www.youtube.com/watch?v=gnxXQw1GHkI",
+    "thumbnail": "https://i.ytimg.com/vi/gnxXQw1GHkI/hqdefault.jpg"
   },
   {
-    "video_id": "quejimBpl4g",
-    "title": "Valorant with friends",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-10-28T22:15:40+00:00",
-    "url": "https://www.youtube.com/watch?v=quejimBpl4g",
-    "thumbnail": "https://i.ytimg.com/vi/quejimBpl4g/hqdefault.jpg"
+    "video_id": "lkYdGJhp0bI",
+    "type": "video",
+    "title": "My best build yet!!! ~ HomeStead Ep. 4 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-10-29T05:49:48+00:00",
+    "url": "https://www.youtube.com/watch?v=lkYdGJhp0bI",
+    "thumbnail": "https://i.ytimg.com/vi/lkYdGJhp0bI/hqdefault.jpg"
   },
   {
-    "video_id": "HfY6b6pCpGE",
-    "title": "High School SMP",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-10-26T08:03:56+00:00",
-    "url": "https://www.youtube.com/watch?v=HfY6b6pCpGE",
-    "thumbnail": "https://i.ytimg.com/vi/HfY6b6pCpGE/hqdefault.jpg"
+    "video_id": "M_SHSV4Kznk",
+    "type": "video",
+    "title": "Building Takes To Long... | Century Craft Episode 2",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-10-28T15:30:03+00:00",
+    "url": "https://www.youtube.com/watch?v=M_SHSV4Kznk",
+    "thumbnail": "https://i.ytimg.com/vi/M_SHSV4Kznk/hqdefault.jpg"
+  },
+  {
+    "video_id": "PYzzOvxvNNo",
+    "type": "video",
+    "title": "Among Us But I Decided To Play With My Viewers...",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-10-26T15:30:01+00:00",
+    "url": "https://www.youtube.com/watch?v=PYzzOvxvNNo",
+    "thumbnail": "https://i.ytimg.com/vi/PYzzOvxvNNo/hqdefault.jpg"
   },
   {
     "video_id": "w7ARo5TTVw0",
+    "type": "video",
     "title": "Making Plans for my Modded Survival World | Solo Survival Ep. 3",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -936,25 +1080,28 @@
     "thumbnail": "https://i.ytimg.com/vi/w7ARo5TTVw0/hqdefault.jpg"
   },
   {
-    "video_id": "MY96gcZRz-4",
-    "title": "Working on Mariposa - BLUEPRINT SMP Live",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-10-19T03:30:41+00:00",
-    "url": "https://www.youtube.com/watch?v=MY96gcZRz-4",
-    "thumbnail": "https://i.ytimg.com/vi/MY96gcZRz-4/hqdefault.jpg"
+    "video_id": "xUTVOSpHW7k",
+    "type": "video",
+    "title": "Let\u2019s build a GIANT windmill! ~ HomeStead Ep. 3 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-10-21T18:00:30+00:00",
+    "url": "https://www.youtube.com/watch?v=xUTVOSpHW7k",
+    "thumbnail": "https://i.ytimg.com/vi/xUTVOSpHW7k/hqdefault.jpg"
   },
   {
-    "video_id": "EktfPteNYuk",
-    "title": "AIRSHIP CONTEST - CREATE MOD",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-10-18T21:03:19+00:00",
-    "url": "https://www.youtube.com/watch?v=EktfPteNYuk",
-    "thumbnail": "https://i.ytimg.com/vi/EktfPteNYuk/hqdefault.jpg"
+    "video_id": "P4mc0GJkdTs",
+    "type": "video",
+    "title": "I Built A Storage Cabin In My Forever World [PT. 4]",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-10-17T14:30:00+00:00",
+    "url": "https://www.youtube.com/watch?v=P4mc0GJkdTs",
+    "thumbnail": "https://i.ytimg.com/vi/P4mc0GJkdTs/hqdefault.jpg"
   },
   {
     "video_id": "aP2Wx7fMxdQ",
+    "type": "video",
     "title": "Deltarune Chapter 2 is a Nightmare (Part 1)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -963,52 +1110,28 @@
     "thumbnail": "https://i.ytimg.com/vi/aP2Wx7fMxdQ/hqdefault.jpg"
   },
   {
-    "video_id": "SB_8URy7rQA",
-    "title": "Working on Mariposa - BLUEPRINT SMP Live",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-10-13T16:14:33+00:00",
-    "url": "https://www.youtube.com/watch?v=SB_8URy7rQA",
-    "thumbnail": "https://i.ytimg.com/vi/SB_8URy7rQA/hqdefault.jpg"
+    "video_id": "mB1GAzpTchk",
+    "type": "video",
+    "title": "The Start of the Farms! ~ HomeStead Ep. 2 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-10-14T18:00:26+00:00",
+    "url": "https://www.youtube.com/watch?v=mB1GAzpTchk",
+    "thumbnail": "https://i.ytimg.com/vi/mB1GAzpTchk/hqdefault.jpg"
   },
   {
-    "video_id": "DeP6AQd3UEM",
-    "title": "Medieval Minecraft",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-10-08T18:52:42+00:00",
-    "url": "https://www.youtube.com/watch?v=DeP6AQd3UEM",
-    "thumbnail": "https://i.ytimg.com/vi/DeP6AQd3UEM/hqdefault.jpg"
-  },
-  {
-    "video_id": "IhINOtJaVbg",
-    "title": "Medieval Minecraft (Portrait)",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-10-08T18:51:28+00:00",
-    "url": "https://www.youtube.com/watch?v=IhINOtJaVbg",
-    "thumbnail": "https://i.ytimg.com/vi/IhINOtJaVbg/hqdefault.jpg"
-  },
-  {
-    "video_id": "LQDSC_xinjU",
-    "title": "Medieval Minecraft Server",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-10-08T18:43:36+00:00",
-    "url": "https://www.youtube.com/watch?v=LQDSC_xinjU",
-    "thumbnail": "https://i.ytimg.com/vi/LQDSC_xinjU/hqdefault.jpg"
-  },
-  {
-    "video_id": "MQxfkIiwxhE",
-    "title": "New Medieval Minecraft Server",
-    "channel_name": "Swraithe",
-    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
-    "published": "2026-10-08T18:42:49+00:00",
-    "url": "https://www.youtube.com/watch?v=MQxfkIiwxhE",
-    "thumbnail": "https://i.ytimg.com/vi/MQxfkIiwxhE/hqdefault.jpg"
+    "video_id": "E2jCgv5eX3M",
+    "type": "video",
+    "title": "Welcome to (another) new world! ~ HomeStead Ep. 1 ~ Cozy Minecraft Modpack",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-10-07T18:00:18+00:00",
+    "url": "https://www.youtube.com/watch?v=E2jCgv5eX3M",
+    "thumbnail": "https://i.ytimg.com/vi/E2jCgv5eX3M/hqdefault.jpg"
   },
   {
     "video_id": "lcg90V6UnbE",
+    "type": "video",
     "title": "Home Is Where the Blaze Is - BLUEPRINT SMP EP#03",
     "channel_name": "AlekBoss",
     "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
@@ -1017,7 +1140,28 @@
     "thumbnail": "https://i.ytimg.com/vi/lcg90V6UnbE/hqdefault.jpg"
   },
   {
+    "video_id": "4qP1JDjliNg",
+    "type": "video",
+    "title": "Bountiful Wilds Hiatus notice!!",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-09-29T01:09:57+00:00",
+    "url": "https://www.youtube.com/watch?v=4qP1JDjliNg",
+    "thumbnail": "https://i.ytimg.com/vi/4qP1JDjliNg/hqdefault.jpg"
+  },
+  {
+    "video_id": "FIE4dCaJ14o",
+    "type": "video",
+    "title": "Minecraft Live Blew My Mind!",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-09-27T17:30:16+00:00",
+    "url": "https://www.youtube.com/watch?v=FIE4dCaJ14o",
+    "thumbnail": "https://i.ytimg.com/vi/FIE4dCaJ14o/hqdefault.jpg"
+  },
+  {
     "video_id": "ec44SzUDdtw",
+    "type": "video",
     "title": "Some fishy business - BLUEPRINT SMP EP#02",
     "channel_name": "AlekBoss",
     "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
@@ -1026,25 +1170,8 @@
     "thumbnail": "https://i.ytimg.com/vi/ec44SzUDdtw/hqdefault.jpg"
   },
   {
-    "video_id": "lGlyoQQ6zJ4",
-    "title": "MINECARFT DUNGEONS with a tiny yellow Snake",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-23T20:33:11+00:00",
-    "url": "https://www.youtube.com/watch?v=lGlyoQQ6zJ4",
-    "thumbnail": "https://i.ytimg.com/vi/lGlyoQQ6zJ4/hqdefault.jpg"
-  },
-  {
-    "video_id": "4EGVU9FOAeU",
-    "title": "Disc hunting with a fish man - BLUEPRINT SMP",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-22T15:27:11+00:00",
-    "url": "https://www.youtube.com/watch?v=4EGVU9FOAeU",
-    "thumbnail": "https://i.ytimg.com/vi/4EGVU9FOAeU/hqdefault.jpg"
-  },
-  {
     "video_id": "62q28vbsZr0",
+    "type": "video",
     "title": "A blazing hot start! - BLUEPRINT SMP EP#01",
     "channel_name": "AlekBoss",
     "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
@@ -1053,16 +1180,18 @@
     "thumbnail": "https://i.ytimg.com/vi/62q28vbsZr0/hqdefault.jpg"
   },
   {
-    "video_id": "YWMbq2xLwXs",
-    "title": "Time to get started",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-15T08:49:42+00:00",
-    "url": "https://www.youtube.com/watch?v=YWMbq2xLwXs",
-    "thumbnail": "https://i.ytimg.com/vi/YWMbq2xLwXs/hqdefault.jpg"
+    "video_id": "ed2t9HJs1V8",
+    "type": "video",
+    "title": "Can We Beat Minecraft On Half A Heart?",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-09-18T15:30:30+00:00",
+    "url": "https://www.youtube.com/watch?v=ed2t9HJs1V8",
+    "thumbnail": "https://i.ytimg.com/vi/ed2t9HJs1V8/hqdefault.jpg"
   },
   {
     "video_id": "zRH-qtX6ePo",
+    "type": "short",
     "title": "Its NEVER that serious man | PugzRulez on twitch |Bombanana",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1071,34 +1200,18 @@
     "thumbnail": "https://i.ytimg.com/vi/zRH-qtX6ePo/hqdefault.jpg"
   },
   {
-    "video_id": "svK0gNHQ4NM",
-    "title": "A NEW BEGINNING - BLUEPRINT SMP Live #01",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-13T03:55:23+00:00",
-    "url": "https://www.youtube.com/watch?v=svK0gNHQ4NM",
-    "thumbnail": "https://i.ytimg.com/vi/svK0gNHQ4NM/hqdefault.jpg"
-  },
-  {
-    "video_id": "ji6GbhG4oeY",
-    "title": "fserfsef",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-13T02:59:37+00:00",
-    "url": "https://www.youtube.com/watch?v=ji6GbhG4oeY",
-    "thumbnail": "https://i.ytimg.com/vi/ji6GbhG4oeY/hqdefault.jpg"
-  },
-  {
-    "video_id": "n1AIc6CkSck",
-    "title": "A NEW BEGINNING - BLUEPRINT SMP Live #01",
-    "channel_name": "AlekBoss",
-    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
-    "published": "2026-09-13T01:17:42+00:00",
-    "url": "https://www.youtube.com/watch?v=n1AIc6CkSck",
-    "thumbnail": "https://i.ytimg.com/vi/n1AIc6CkSck/hqdefault.jpg"
+    "video_id": "uQiqo0BF_8g",
+    "type": "short",
+    "title": "Every Subscriber I Place Copper",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-09-11T22:26:03+00:00",
+    "url": "https://www.youtube.com/shorts/uQiqo0BF_8g",
+    "thumbnail": "https://i.ytimg.com/vi/uQiqo0BF_8g/hqdefault.jpg"
   },
   {
     "video_id": "z_gEdTfaf3A",
+    "type": "video",
     "title": "Will I reach Eternus???",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1107,7 +1220,28 @@
     "thumbnail": "https://i.ytimg.com/vi/z_gEdTfaf3A/hqdefault.jpg"
   },
   {
+    "video_id": "nXamkvqUWq8",
+    "type": "video",
+    "title": "The Journey Starts Today! | Century Craft Episode 1",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-09-09T15:30:40+00:00",
+    "url": "https://www.youtube.com/watch?v=nXamkvqUWq8",
+    "thumbnail": "https://i.ytimg.com/vi/nXamkvqUWq8/hqdefault.jpg"
+  },
+  {
+    "video_id": "NMsr7Nwl_ik",
+    "type": "video",
+    "title": "Reacting To My Crazy Minecraft Manhunt!",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-09-06T15:30:06+00:00",
+    "url": "https://www.youtube.com/watch?v=NMsr7Nwl_ik",
+    "thumbnail": "https://i.ytimg.com/vi/NMsr7Nwl_ik/hqdefault.jpg"
+  },
+  {
     "video_id": "BCtXIW0qqes",
+    "type": "short",
     "title": "BLUEPRINT SMP - APPLICATIONS OPEN NOW",
     "channel_name": "AlekBoss",
     "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
@@ -1117,6 +1251,7 @@
   },
   {
     "video_id": "ymsP9mQSy3Q",
+    "type": "video",
     "title": "BLUEPRINT SMP Applications Open - Join Now",
     "channel_name": "AlekBoss",
     "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
@@ -1126,6 +1261,7 @@
   },
   {
     "video_id": "e9xAcYDWzSQ",
+    "type": "video",
     "title": "Playing DELTARUNE for the First Time (Chapter 1)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1134,7 +1270,28 @@
     "thumbnail": "https://i.ytimg.com/vi/e9xAcYDWzSQ/hqdefault.jpg"
   },
   {
+    "video_id": "vK-6co4iddQ",
+    "type": "video",
+    "title": "Can I Win an Unscripted Manhunt as A Hunter?",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-09-02T15:15:06+00:00",
+    "url": "https://www.youtube.com/watch?v=vK-6co4iddQ",
+    "thumbnail": "https://i.ytimg.com/vi/vK-6co4iddQ/hqdefault.jpg"
+  },
+  {
+    "video_id": "Wvukm32gabI",
+    "type": "video",
+    "title": "I Played Among Us Shift and Sneak With Viewers and It Was...",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-08-29T15:15:11+00:00",
+    "url": "https://www.youtube.com/watch?v=Wvukm32gabI",
+    "thumbnail": "https://i.ytimg.com/vi/Wvukm32gabI/hqdefault.jpg"
+  },
+  {
     "video_id": "M8zICkcbdfM",
+    "type": "video",
     "title": "I BEAT UNDERTALE (Part 4)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1143,7 +1300,18 @@
     "thumbnail": "https://i.ytimg.com/vi/M8zICkcbdfM/hqdefault.jpg"
   },
   {
+    "video_id": "xAUX-Dn2LeU",
+    "type": "video",
+    "title": "Excavating and Story Telling | Minecraft Hardcore Duos Episode 2",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-08-25T15:30:17+00:00",
+    "url": "https://www.youtube.com/watch?v=xAUX-Dn2LeU",
+    "thumbnail": "https://i.ytimg.com/vi/xAUX-Dn2LeU/hqdefault.jpg"
+  },
+  {
     "video_id": "ESDglPdPJ1U",
+    "type": "video",
     "title": "Modern Warfare 4 is....",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1152,7 +1320,18 @@
     "thumbnail": "https://i.ytimg.com/vi/ESDglPdPJ1U/hqdefault.jpg"
   },
   {
+    "video_id": "46C6tfN0kYM",
+    "type": "video",
+    "title": "Upgrading and Renovating! | Minecraft Forever World Episode 3",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-08-21T15:00:22+00:00",
+    "url": "https://www.youtube.com/watch?v=46C6tfN0kYM",
+    "thumbnail": "https://i.ytimg.com/vi/46C6tfN0kYM/hqdefault.jpg"
+  },
+  {
     "video_id": "V2jN3U_j_oQ",
+    "type": "video",
     "title": "Yellow Science Dork Helps me Survive in UNDERTALE (Part 3)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1161,7 +1340,18 @@
     "thumbnail": "https://i.ytimg.com/vi/V2jN3U_j_oQ/hqdefault.jpg"
   },
   {
+    "video_id": "pkajbdkZOi0",
+    "type": "video",
+    "title": "2 Players. 1 World. 1 Life. | Minecraft Hardcore Duos Episode 1",
+    "channel_name": "Vexi",
+    "channel_id": "UCNEelP18K8F_6lY4_DnHZQw",
+    "published": "2026-08-17T18:00:13+00:00",
+    "url": "https://www.youtube.com/watch?v=pkajbdkZOi0",
+    "thumbnail": "https://i.ytimg.com/vi/pkajbdkZOi0/hqdefault.jpg"
+  },
+  {
     "video_id": "7-O7dr0EKJ4",
+    "type": "video",
     "title": "Being Stalked by a Monster in Undertale (Part 2)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1171,6 +1361,7 @@
   },
   {
     "video_id": "eEWw8d5bdtY",
+    "type": "short",
     "title": "Spoon!..... . . . . . . . . #arenabreakout #lootershooter #gaming #gamingvideos #gamingshorts",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1180,6 +1371,7 @@
   },
   {
     "video_id": "4QfoKGzUJeU",
+    "type": "short",
     "title": "I Tried MW2019 Again in 2026... #gaming #modernwarfare #callofduty #warzone #mw4 #mw2019",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1189,6 +1381,7 @@
   },
   {
     "video_id": "TvkNmKNPxyw",
+    "type": "video",
     "title": "Can MW4 Fill These Boots?",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1197,7 +1390,28 @@
     "thumbnail": "https://i.ytimg.com/vi/TvkNmKNPxyw/hqdefault.jpg"
   },
   {
+    "video_id": "3UtLiaox08w",
+    "type": "video",
+    "title": "How to Voice Act (For Beginners)",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-08-15T21:16:18+00:00",
+    "url": "https://www.youtube.com/watch?v=3UtLiaox08w",
+    "thumbnail": "https://i.ytimg.com/vi/3UtLiaox08w/hqdefault.jpg"
+  },
+  {
+    "video_id": "noUJKKwhL4E",
+    "type": "video",
+    "title": "An Expedition ~ Bountiful Wilds Ep. 2",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-08-12T19:37:27+00:00",
+    "url": "https://www.youtube.com/watch?v=noUJKKwhL4E",
+    "thumbnail": "https://i.ytimg.com/vi/noUJKKwhL4E/hqdefault.jpg"
+  },
+  {
     "video_id": "wwxNzhroG7g",
+    "type": "video",
     "title": "BREAKMYBONES || Arena Breakout Infinite ||",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1207,6 +1421,7 @@
   },
   {
     "video_id": "7g9qkgYJnJQ",
+    "type": "video",
     "title": "Chains of Huhhh?!? || Warframe Episode 1||",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1215,7 +1430,18 @@
     "thumbnail": "https://i.ytimg.com/vi/7g9qkgYJnJQ/hqdefault.jpg"
   },
   {
+    "video_id": "noNNhSdoeaM",
+    "type": "short",
+    "title": "@TheEliteLabib  is my best friend",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-08-07T09:14:02+00:00",
+    "url": "https://www.youtube.com/shorts/noNNhSdoeaM",
+    "thumbnail": "https://i.ytimg.com/vi/noNNhSdoeaM/hqdefault.jpg"
+  },
+  {
     "video_id": "bQ3Bjj9iE0E",
+    "type": "video",
     "title": "Playing Undertale for the First Time (Part 1)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1225,6 +1451,7 @@
   },
   {
     "video_id": "ScGotcHv6o4",
+    "type": "short",
     "title": "Iron Farm Mechanics - Badly Explained #minecraft #minecraftbuilding",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1234,6 +1461,7 @@
   },
   {
     "video_id": "zexW_JSkkM0",
+    "type": "video",
     "title": "Building an Iron Farm Inside a Mountain | Solo Survival Ep. 2",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1243,6 +1471,7 @@
   },
   {
     "video_id": "dqM4jppc9OE",
+    "type": "video",
     "title": "This New Survival Game is AWESOME! - ISO CORE Playtest",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1251,7 +1480,18 @@
     "thumbnail": "https://i.ytimg.com/vi/dqM4jppc9OE/hqdefault.jpg"
   },
   {
+    "video_id": "MRnc1fRarro",
+    "type": "video",
+    "title": "A new world! ~ Bountiful Wilds ~ Ep 1",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2026-07-29T20:12:41+00:00",
+    "url": "https://www.youtube.com/watch?v=MRnc1fRarro",
+    "thumbnail": "https://i.ytimg.com/vi/MRnc1fRarro/hqdefault.jpg"
+  },
+  {
     "video_id": "mhMjUTVUxRM",
+    "type": "short",
     "title": "WTF IS HE ON ABOUT | #pugzrulez on #Twitch",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1261,6 +1501,7 @@
   },
   {
     "video_id": "fgM5K3ZGebk",
+    "type": "short",
     "title": "HE is NOT David Attenborough | #pugzrulez on #Twitch",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1270,6 +1511,7 @@
   },
   {
     "video_id": "7zjxttFKdLw",
+    "type": "short",
     "title": "HE is NOT David Attenborough | #pugzrulez on #Twitch",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1279,6 +1521,7 @@
   },
   {
     "video_id": "0gYtexB-abU",
+    "type": "short",
     "title": "Hes kinda tuff wait | #pugzrulez on #Twitch",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1288,6 +1531,7 @@
   },
   {
     "video_id": "9n6-L0l9UQc",
+    "type": "short",
     "title": "WHY IS HE SINGING LMAO | #pugzrulez on #Twitch",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1297,6 +1541,7 @@
   },
   {
     "video_id": "YtJ3cKNYl-Q",
+    "type": "video",
     "title": "Playing a MULTIPLAYER Horror Mod (wonderland.jar)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1306,6 +1551,7 @@
   },
   {
     "video_id": "a2xrjdMpY0A",
+    "type": "short",
     "title": "3 Hour Base - After the 3 Hours",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1315,6 +1561,7 @@
   },
   {
     "video_id": "AV_Q7AQIfLQ",
+    "type": "short",
     "title": "BRO IS NOT NONCHALANT",
     "channel_name": "PugzRulez",
     "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
@@ -1323,7 +1570,38 @@
     "thumbnail": "https://i.ytimg.com/vi/AV_Q7AQIfLQ/hqdefault.jpg"
   },
   {
+    "video_id": "w69KNUi-v14",
+    "type": "short",
+    "title": "WHY THE HELL IS THIS FISH SO BIG WHAT THE",
+    "channel_name": "PugzRulez",
+    "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
+    "published": "2026-07-24T02:27:04+00:00",
+    "url": "https://www.youtube.com/shorts/w69KNUi-v14",
+    "thumbnail": "https://i.ytimg.com/vi/w69KNUi-v14/hqdefault.jpg"
+  },
+  {
+    "video_id": "Qz4GRBhwoP4",
+    "type": "short",
+    "title": "WHY THE HELL DID I FALL THROUGH THE FLOOR",
+    "channel_name": "PugzRulez",
+    "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
+    "published": "2026-07-24T02:25:54+00:00",
+    "url": "https://www.youtube.com/shorts/Qz4GRBhwoP4",
+    "thumbnail": "https://i.ytimg.com/vi/Qz4GRBhwoP4/hqdefault.jpg"
+  },
+  {
+    "video_id": "20FBIypCr3g",
+    "type": "short",
+    "title": "WHERED HE COME FROM",
+    "channel_name": "PugzRulez",
+    "channel_id": "UC6M3zWo59YiERl2oLEMF2UA",
+    "published": "2026-07-24T02:23:47+00:00",
+    "url": "https://www.youtube.com/shorts/20FBIypCr3g",
+    "thumbnail": "https://i.ytimg.com/vi/20FBIypCr3g/hqdefault.jpg"
+  },
+  {
     "video_id": "fuLdfJ_dT3U",
+    "type": "video",
     "title": "So Warframe Finally Got Me... || Warframe Episode 0 ||",
     "channel_name": "Mae",
     "channel_id": "UCqpQp4Y2j9PYchQ8n2JXVJQ",
@@ -1333,6 +1611,7 @@
   },
   {
     "video_id": "m1UA8FO6Ohw",
+    "type": "video",
     "title": "Building A Minecraft Starter Base in 3 Hours | Solo Survival Ep. 1",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1341,7 +1620,48 @@
     "thumbnail": "https://i.ytimg.com/vi/m1UA8FO6Ohw/hqdefault.jpg"
   },
   {
+    "video_id": "c4w-AmjnOD0",
+    "type": "video",
+    "title": "Trolling My Boss in Bedwars",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-07-06T10:39:43+00:00",
+    "url": "https://www.youtube.com/watch?v=c4w-AmjnOD0",
+    "thumbnail": "https://i.ytimg.com/vi/c4w-AmjnOD0/hqdefault.jpg"
+  },
+  {
+    "video_id": "7furzHABSdo",
+    "type": "short",
+    "title": "Epstein Files",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-06-21T17:41:36+00:00",
+    "url": "https://www.youtube.com/shorts/7furzHABSdo",
+    "thumbnail": "https://i.ytimg.com/vi/7furzHABSdo/hqdefault.jpg"
+  },
+  {
+    "video_id": "PTNN8L8uoPU",
+    "type": "short",
+    "title": "Best Friends",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-06-12T14:48:19+00:00",
+    "url": "https://www.youtube.com/shorts/PTNN8L8uoPU",
+    "thumbnail": "https://i.ytimg.com/vi/PTNN8L8uoPU/hqdefault.jpg"
+  },
+  {
+    "video_id": "VOLBICPcwxI",
+    "type": "short",
+    "title": "i Became a Minecraft Actor",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-06-12T10:32:44+00:00",
+    "url": "https://www.youtube.com/shorts/VOLBICPcwxI",
+    "thumbnail": "https://i.ytimg.com/vi/VOLBICPcwxI/hqdefault.jpg"
+  },
+  {
     "video_id": "NpryQ-Le5Z8",
+    "type": "video",
     "title": "Makin' Progress - NeoCraft SMP #2",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1350,7 +1670,28 @@
     "thumbnail": "https://i.ytimg.com/vi/NpryQ-Le5Z8/hqdefault.jpg"
   },
   {
+    "video_id": "T2vHy7X0hC0",
+    "type": "short",
+    "title": "POV: Your Friend is a Sleep Paralysis Demon...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-05-24T11:39:40+00:00",
+    "url": "https://www.youtube.com/shorts/T2vHy7X0hC0",
+    "thumbnail": "https://i.ytimg.com/vi/T2vHy7X0hC0/hqdefault.jpg"
+  },
+  {
+    "video_id": "efirVoiJCBA",
+    "type": "short",
+    "title": "If Dream was a Sleep Paralysis Demon",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-05-24T10:59:58+00:00",
+    "url": "https://www.youtube.com/shorts/efirVoiJCBA",
+    "thumbnail": "https://i.ytimg.com/vi/efirVoiJCBA/hqdefault.jpg"
+  },
+  {
     "video_id": "6u5DUE8FabA",
+    "type": "video",
     "title": "A Minecraft Mod that Destroys Your Mind",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1360,6 +1701,7 @@
   },
   {
     "video_id": "GekY0ewZE4I",
+    "type": "video",
     "title": "Where I've been",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1368,7 +1710,68 @@
     "thumbnail": "https://i.ytimg.com/vi/GekY0ewZE4I/hqdefault.jpg"
   },
   {
+    "video_id": "6pneCgcIv4A",
+    "type": "video",
+    "title": "No Friends [FT. Cadmium & Rosendale] - Minecraft Music Video",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-05-04T01:06:21+00:00",
+    "url": "https://www.youtube.com/watch?v=6pneCgcIv4A",
+    "thumbnail": "https://i.ytimg.com/vi/6pneCgcIv4A/hqdefault.jpg"
+  },
+  {
+    "video_id": "ym06SQz0Be8",
+    "type": "short",
+    "title": "betting on skeletons",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-27T08:36:43+00:00",
+    "url": "https://www.youtube.com/shorts/ym06SQz0Be8",
+    "thumbnail": "https://i.ytimg.com/vi/ym06SQz0Be8/hqdefault.jpg"
+  },
+  {
+    "video_id": "6SC_wqFTezY",
+    "type": "short",
+    "title": "english not englishing",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-27T08:34:11+00:00",
+    "url": "https://www.youtube.com/shorts/6SC_wqFTezY",
+    "thumbnail": "https://i.ytimg.com/vi/6SC_wqFTezY/hqdefault.jpg"
+  },
+  {
+    "video_id": "FZJLBNp-0l4",
+    "type": "short",
+    "title": "schools be like when you bully someone",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-27T08:31:35+00:00",
+    "url": "https://www.youtube.com/shorts/FZJLBNp-0l4",
+    "thumbnail": "https://i.ytimg.com/vi/FZJLBNp-0l4/hqdefault.jpg"
+  },
+  {
+    "video_id": "tf8NCb7wPYU",
+    "type": "short",
+    "title": "i accidentally hit him",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-27T08:27:43+00:00",
+    "url": "https://www.youtube.com/shorts/tf8NCb7wPYU",
+    "thumbnail": "https://i.ytimg.com/vi/tf8NCb7wPYU/hqdefault.jpg"
+  },
+  {
+    "video_id": "EUdpF2YyJUA",
+    "type": "short",
+    "title": "trying to get him in",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-27T08:19:47+00:00",
+    "url": "https://www.youtube.com/shorts/EUdpF2YyJUA",
+    "thumbnail": "https://i.ytimg.com/vi/EUdpF2YyJUA/hqdefault.jpg"
+  },
+  {
     "video_id": "u3gZB2913nc",
+    "type": "video",
     "title": "Building A New Foundation - NeoCraft SMP #1",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1377,7 +1780,68 @@
     "thumbnail": "https://i.ytimg.com/vi/u3gZB2913nc/hqdefault.jpg"
   },
   {
+    "video_id": "wre7AI2QshA",
+    "type": "video",
+    "title": "We Found a Village",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-24T23:01:06+00:00",
+    "url": "https://www.youtube.com/watch?v=wre7AI2QshA",
+    "thumbnail": "https://i.ytimg.com/vi/wre7AI2QshA/hqdefault.jpg"
+  },
+  {
+    "video_id": "_CTdd3T6WCY",
+    "type": "video",
+    "title": "Shorts SMP Episode 1",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-22T18:33:37+00:00",
+    "url": "https://www.youtube.com/watch?v=_CTdd3T6WCY",
+    "thumbnail": "https://i.ytimg.com/vi/_CTdd3T6WCY/hqdefault.jpg"
+  },
+  {
+    "video_id": "AZu8PHa1fSY",
+    "type": "video",
+    "title": "I Got Ragebaited\u2026 Then accidentally Called 911",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-04-21T21:34:05+00:00",
+    "url": "https://www.youtube.com/watch?v=AZu8PHa1fSY",
+    "thumbnail": "https://i.ytimg.com/vi/AZu8PHa1fSY/hqdefault.jpg"
+  },
+  {
+    "video_id": "njJ1Lp7lge0",
+    "type": "video",
+    "title": "The Podcast SMP Episode 2 - (Ft. Swrrdz)",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-02-04T15:12:29+00:00",
+    "url": "https://www.youtube.com/watch?v=njJ1Lp7lge0",
+    "thumbnail": "https://i.ytimg.com/vi/njJ1Lp7lge0/hqdefault.jpg"
+  },
+  {
+    "video_id": "XK9arR-u3xw",
+    "type": "video",
+    "title": "The Podcast SMP Episode 1 - (Ft. TheBreadGiver)",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-02-01T13:59:04+00:00",
+    "url": "https://www.youtube.com/watch?v=XK9arR-u3xw",
+    "thumbnail": "https://i.ytimg.com/vi/XK9arR-u3xw/hqdefault.jpg"
+  },
+  {
+    "video_id": "yV2wlZTT1aM",
+    "type": "video",
+    "title": "I Got Sold On This SMP...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2026-01-03T10:14:21+00:00",
+    "url": "https://www.youtube.com/watch?v=yV2wlZTT1aM",
+    "thumbnail": "https://i.ytimg.com/vi/yV2wlZTT1aM/hqdefault.jpg"
+  },
+  {
     "video_id": "qGd9ODkKK20",
+    "type": "video",
     "title": "Hardcore Episode 7: getting good p2",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1386,7 +1850,18 @@
     "thumbnail": "https://i.ytimg.com/vi/qGd9ODkKK20/hqdefault.jpg"
   },
   {
+    "video_id": "XRIwuBRXBoI",
+    "type": "video",
+    "title": "We Just Started This SMP Together...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-29T09:00:55+00:00",
+    "url": "https://www.youtube.com/watch?v=XRIwuBRXBoI",
+    "thumbnail": "https://i.ytimg.com/vi/XRIwuBRXBoI/hqdefault.jpg"
+  },
+  {
     "video_id": "82v6pkMsOfM",
+    "type": "video",
     "title": "Hardcore Episode 6: More building.....",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1395,7 +1870,48 @@
     "thumbnail": "https://i.ytimg.com/vi/82v6pkMsOfM/hqdefault.jpg"
   },
   {
+    "video_id": "UuaebobUiPw",
+    "type": "video",
+    "title": "Minecraft, But I Have 3 Lives In This SMP...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-19T10:16:55+00:00",
+    "url": "https://www.youtube.com/watch?v=UuaebobUiPw",
+    "thumbnail": "https://i.ytimg.com/vi/UuaebobUiPw/hqdefault.jpg"
+  },
+  {
+    "video_id": "KjQV5T4oznE",
+    "type": "video",
+    "title": "I made a Villager Breeder in The Realm SMP",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-17T14:10:19+00:00",
+    "url": "https://www.youtube.com/watch?v=KjQV5T4oznE",
+    "thumbnail": "https://i.ytimg.com/vi/KjQV5T4oznE/hqdefault.jpg"
+  },
+  {
+    "video_id": "cZ7Eq9_VInc",
+    "type": "video",
+    "title": "Minecraft, but I play SOLO In The Realm SMP...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-15T14:33:22+00:00",
+    "url": "https://www.youtube.com/watch?v=cZ7Eq9_VInc",
+    "thumbnail": "https://i.ytimg.com/vi/cZ7Eq9_VInc/hqdefault.jpg"
+  },
+  {
+    "video_id": "76DBkTAlhHI",
+    "type": "video",
+    "title": "The Worst Players 1v1 in Minecraft Bedwars",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-13T21:51:45+00:00",
+    "url": "https://www.youtube.com/watch?v=76DBkTAlhHI",
+    "thumbnail": "https://i.ytimg.com/vi/76DBkTAlhHI/hqdefault.jpg"
+  },
+  {
     "video_id": "IoN0vfSy8U4",
+    "type": "video",
     "title": "Hardcore Episode 5: Nether Adeventure",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1404,7 +1920,18 @@
     "thumbnail": "https://i.ytimg.com/vi/IoN0vfSy8U4/hqdefault.jpg"
   },
   {
+    "video_id": "IbHGxx8nRi4",
+    "type": "video",
+    "title": "We Got Mobbed In The Realm SMP...",
+    "channel_name": "Swraithe",
+    "channel_id": "UCpmCQF_hXuohYWjO7CV6gNg",
+    "published": "2025-12-12T16:00:29+00:00",
+    "url": "https://www.youtube.com/watch?v=IbHGxx8nRi4",
+    "thumbnail": "https://i.ytimg.com/vi/IbHGxx8nRi4/hqdefault.jpg"
+  },
+  {
     "video_id": "wZNGyzYnk8I",
+    "type": "video",
     "title": "Hardcore Episode 4: Building, building and more building!",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1414,6 +1941,7 @@
   },
   {
     "video_id": "mSi1PR-_zwg",
+    "type": "video",
     "title": "Hardcore Episode 3: Getting Good",
     "channel_name": "DrDuck",
     "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
@@ -1422,7 +1950,18 @@
     "thumbnail": "https://i.ytimg.com/vi/mSi1PR-_zwg/hqdefault.jpg"
   },
   {
+    "video_id": "n5ow_2iN_Tk",
+    "type": "video",
+    "title": "Hardcore Episode 2: I HATE VILLAGERS",
+    "channel_name": "DrDuck",
+    "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
+    "published": "2025-12-07T02:06:43+00:00",
+    "url": "https://www.youtube.com/watch?v=n5ow_2iN_Tk",
+    "thumbnail": "https://i.ytimg.com/vi/n5ow_2iN_Tk/hqdefault.jpg"
+  },
+  {
     "video_id": "Qca95CI8mDg",
+    "type": "video",
     "title": "Starting Something New",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1431,7 +1970,18 @@
     "thumbnail": "https://i.ytimg.com/vi/Qca95CI8mDg/hqdefault.jpg"
   },
   {
+    "video_id": "pbtckGV5iCc",
+    "type": "video",
+    "title": "Hardcore Episode 1: Humble Abode",
+    "channel_name": "DrDuck",
+    "channel_id": "UC5fkzCAvvslYkDLIQduBoIg",
+    "published": "2025-12-04T23:10:00+00:00",
+    "url": "https://www.youtube.com/watch?v=pbtckGV5iCc",
+    "thumbnail": "https://i.ytimg.com/vi/pbtckGV5iCc/hqdefault.jpg"
+  },
+  {
     "video_id": "K9MxoI-1_KQ",
+    "type": "video",
     "title": "Making Better Create Machines with Redstone - Modded Minecraft #6",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1441,6 +1991,7 @@
   },
   {
     "video_id": "FEbWIeegLfw",
+    "type": "video",
     "title": "I Used Create to Build a Super-Smelter - Modded Minecraft #5",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1450,6 +2001,7 @@
   },
   {
     "video_id": "v_BB6nnbChw",
+    "type": "video",
     "title": "Giving My Portal Room a Much-Needed Makeover - Modded Survival Minecraft #4",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1459,6 +2011,7 @@
   },
   {
     "video_id": "sIEb5v6-mFM",
+    "type": "video",
     "title": "Exploring Jungle Temples to Steal Redstone - Modded Survival Minecraft #3",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1468,6 +2021,7 @@
   },
   {
     "video_id": "hCa--2PfQbE",
+    "type": "video",
     "title": "A Small Start to a Big Project  - Modded Survival Minecraft #2",
     "channel_name": "Corvid Questing Co",
     "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
@@ -1476,7 +2030,318 @@
     "thumbnail": "https://i.ytimg.com/vi/hCa--2PfQbE/hqdefault.jpg"
   },
   {
+    "video_id": "u9a-xnTPcuo",
+    "type": "short",
+    "title": "Poison Again | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-09-14T20:57:33+00:00",
+    "url": "https://www.youtube.com/shorts/u9a-xnTPcuo",
+    "thumbnail": "https://i.ytimg.com/vi/u9a-xnTPcuo/hqdefault.jpg"
+  },
+  {
+    "video_id": "EECqa88pstE",
+    "type": "short",
+    "title": "Bad Luck in the Deep Dark",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-09-14T20:00:06+00:00",
+    "url": "https://www.youtube.com/shorts/EECqa88pstE",
+    "thumbnail": "https://i.ytimg.com/vi/EECqa88pstE/hqdefault.jpg"
+  },
+  {
+    "video_id": "aH1GX9Uf2ys",
+    "type": "short",
+    "title": "Chilling in the Ice Box",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-09-12T08:00:00+00:00",
+    "url": "https://www.youtube.com/shorts/aH1GX9Uf2ys",
+    "thumbnail": "https://i.ytimg.com/vi/aH1GX9Uf2ys/hqdefault.jpg"
+  },
+  {
+    "video_id": "s7PXFYhMlA8",
+    "type": "short",
+    "title": "THE FLY IS DEAD!!!!! | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-09-09T23:14:22+00:00",
+    "url": "https://www.youtube.com/shorts/s7PXFYhMlA8",
+    "thumbnail": "https://i.ytimg.com/vi/s7PXFYhMlA8/hqdefault.jpg"
+  },
+  {
+    "video_id": "qtWCj2BhJYQ",
+    "type": "short",
+    "title": "Died of poison hahaha | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-09-09T22:53:42+00:00",
+    "url": "https://www.youtube.com/shorts/qtWCj2BhJYQ",
+    "thumbnail": "https://i.ytimg.com/vi/qtWCj2BhJYQ/hqdefault.jpg"
+  },
+  {
+    "video_id": "TtPGgcw9B6E",
+    "type": "video",
+    "title": "First try of today lets go | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-09-09T22:51:08+00:00",
+    "url": "https://www.youtube.com/watch?v=TtPGgcw9B6E",
+    "thumbnail": "https://i.ytimg.com/vi/TtPGgcw9B6E/hqdefault.jpg"
+  },
+  {
+    "video_id": "lfRvZ3oGMjE",
+    "type": "video",
+    "title": "Starting a New World by Exploring Ancient Cities - Modded Survival Minecraft",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-09-09T17:01:07+00:00",
+    "url": "https://www.youtube.com/watch?v=lfRvZ3oGMjE",
+    "thumbnail": "https://i.ytimg.com/vi/lfRvZ3oGMjE/hqdefault.jpg"
+  },
+  {
+    "video_id": "sH5gCii8f2w",
+    "type": "short",
+    "title": "Making Bad Decisions in an Ancient City (Full Video out now!) #minecraftsurvival #minecraft",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-09-06T20:22:00+00:00",
+    "url": "https://www.youtube.com/shorts/sH5gCii8f2w",
+    "thumbnail": "https://i.ytimg.com/vi/sH5gCii8f2w/hqdefault.jpg"
+  },
+  {
+    "video_id": "R5C5QT7zCfg",
+    "type": "short",
+    "title": "Messing Around While Waiting #minecraft #gaming",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-09-04T11:00:54+00:00",
+    "url": "https://www.youtube.com/shorts/R5C5QT7zCfg",
+    "thumbnail": "https://i.ytimg.com/vi/R5C5QT7zCfg/hqdefault.jpg"
+  },
+  {
+    "video_id": "GTMwDV3mAi0",
+    "type": "video",
+    "title": "I'm Back! ~ CollabCraft SMP ~ Ep. 12",
+    "channel_name": "Midnightmeow22",
+    "channel_id": "UC114BANqUspdSVJ1xncEvyw",
+    "published": "2025-08-02T02:01:43+00:00",
+    "url": "https://www.youtube.com/watch?v=GTMwDV3mAi0",
+    "thumbnail": "https://i.ytimg.com/vi/GTMwDV3mAi0/hqdefault.jpg"
+  },
+  {
+    "video_id": "FnZ2bpISgF8",
+    "type": "short",
+    "title": "Why I Don't Play Hardcore  #minecraft #moddedminecraft",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-07-31T22:30:03+00:00",
+    "url": "https://www.youtube.com/shorts/FnZ2bpISgF8",
+    "thumbnail": "https://i.ytimg.com/vi/FnZ2bpISgF8/hqdefault.jpg"
+  },
+  {
+    "video_id": "chLCTRxYUk0",
+    "type": "short",
+    "title": "when the universe answers your question | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-26T23:33:54+00:00",
+    "url": "https://www.youtube.com/shorts/chLCTRxYUk0",
+    "thumbnail": "https://i.ytimg.com/vi/chLCTRxYUk0/hqdefault.jpg"
+  },
+  {
+    "video_id": "WPW3ROKb9dI",
+    "type": "short",
+    "title": "how to break the map | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-26T23:31:29+00:00",
+    "url": "https://www.youtube.com/shorts/WPW3ROKb9dI",
+    "thumbnail": "https://i.ytimg.com/vi/WPW3ROKb9dI/hqdefault.jpg"
+  },
+  {
+    "video_id": "RUpoVjzGIS8",
+    "type": "short",
+    "title": "ended as fast food | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-25T23:37:09+00:00",
+    "url": "https://www.youtube.com/shorts/RUpoVjzGIS8",
+    "thumbnail": "https://i.ytimg.com/vi/RUpoVjzGIS8/hqdefault.jpg"
+  },
+  {
+    "video_id": "qjMRknHSetE",
+    "type": "short",
+    "title": "Solanum \u2665\ufe0f | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-25T00:03:38+00:00",
+    "url": "https://www.youtube.com/shorts/qjMRknHSetE",
+    "thumbnail": "https://i.ytimg.com/vi/qjMRknHSetE/hqdefault.jpg"
+  },
+  {
+    "video_id": "2C9liON-a8Y",
+    "type": "short",
+    "title": "Sorry Solanum.. | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-25T00:01:51+00:00",
+    "url": "https://www.youtube.com/shorts/2C9liON-a8Y",
+    "thumbnail": "https://i.ytimg.com/vi/2C9liON-a8Y/hqdefault.jpg"
+  },
+  {
+    "video_id": "5BeIFbvyfmE",
+    "type": "short",
+    "title": "first try | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-25T00:01:35+00:00",
+    "url": "https://www.youtube.com/shorts/5BeIFbvyfmE",
+    "thumbnail": "https://i.ytimg.com/vi/5BeIFbvyfmE/hqdefault.jpg"
+  },
+  {
+    "video_id": "9pfTu-ByUuE",
+    "type": "video",
+    "title": "FREEZING TO DEATH WHILE SEARCHING FOR MY SISTER | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-23T20:49:03+00:00",
+    "url": "https://www.youtube.com/watch?v=9pfTu-ByUuE",
+    "thumbnail": "https://i.ytimg.com/vi/9pfTu-ByUuE/hqdefault.jpg"
+  },
+  {
+    "video_id": "4UmiTxTWzBM",
+    "type": "video",
+    "title": "BACK AT IT AGAIN, THE NEPTUNE GRAIND STARTS NOW | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:58:37+00:00",
+    "url": "https://www.youtube.com/watch?v=4UmiTxTWzBM",
+    "thumbnail": "https://i.ytimg.com/vi/4UmiTxTWzBM/hqdefault.jpg"
+  },
+  {
+    "video_id": "FhHYOO7vHVo",
+    "type": "short",
+    "title": "lets try to not crash again.................... | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:58:06+00:00",
+    "url": "https://www.youtube.com/shorts/FhHYOO7vHVo",
+    "thumbnail": "https://i.ytimg.com/vi/FhHYOO7vHVo/hqdefault.jpg"
+  },
+  {
+    "video_id": "TYF32GplKZU",
+    "type": "video",
+    "title": "shortcut | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:57:22+00:00",
+    "url": "https://www.youtube.com/watch?v=TYF32GplKZU",
+    "thumbnail": "https://i.ytimg.com/vi/TYF32GplKZU/hqdefault.jpg"
+  },
+  {
+    "video_id": "E5AKxo9YJW8",
+    "type": "video",
+    "title": "well...that was this loop, I hope you had fun | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:56:15+00:00",
+    "url": "https://www.youtube.com/watch?v=E5AKxo9YJW8",
+    "thumbnail": "https://i.ytimg.com/vi/E5AKxo9YJW8/hqdefault.jpg"
+  },
+  {
+    "video_id": "hfDoDQ_FIGs",
+    "type": "short",
+    "title": "keep shooting at the wrong spot | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:53:37+00:00",
+    "url": "https://www.youtube.com/shorts/hfDoDQ_FIGs",
+    "thumbnail": "https://i.ytimg.com/vi/hfDoDQ_FIGs/hqdefault.jpg"
+  },
+  {
+    "video_id": "KeZMCfKniv0",
+    "type": "short",
+    "title": "black hole surfing simulator | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:53:29+00:00",
+    "url": "https://www.youtube.com/shorts/KeZMCfKniv0",
+    "thumbnail": "https://i.ytimg.com/vi/KeZMCfKniv0/hqdefault.jpg"
+  },
+  {
+    "video_id": "hlpEyHgnpIU",
+    "type": "short",
+    "title": "falling into a black hole...? NOT TODAY | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:53:23+00:00",
+    "url": "https://www.youtube.com/shorts/hlpEyHgnpIU",
+    "thumbnail": "https://i.ytimg.com/vi/hlpEyHgnpIU/hqdefault.jpg"
+  },
+  {
+    "video_id": "S-KxJhNfeJ0",
+    "type": "short",
+    "title": "adding 15 seconds to a hearthians life | #alekboss26 su #Twitch",
+    "channel_name": "AlekBoss",
+    "channel_id": "UCSKX-v_Lp5pkTDGXnKp6c0w",
+    "published": "2025-07-18T22:53:17+00:00",
+    "url": "https://www.youtube.com/shorts/S-KxJhNfeJ0",
+    "thumbnail": "https://i.ytimg.com/vi/S-KxJhNfeJ0/hqdefault.jpg"
+  },
+  {
+    "video_id": "kZdXPSXxsec",
+    "type": "short",
+    "title": "Copper Golems are Coming to Minecraft! #minecraft #coppergolem",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-07-01T18:23:52+00:00",
+    "url": "https://www.youtube.com/shorts/kZdXPSXxsec",
+    "thumbnail": "https://i.ytimg.com/vi/kZdXPSXxsec/hqdefault.jpg"
+  },
+  {
+    "video_id": "xNBvJm-rh50",
+    "type": "video",
+    "title": "Getting My First Happy Ghast! (with My Cat Tato) - Minecraft Chase The Skies Update",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-06-21T20:49:09+00:00",
+    "url": "https://www.youtube.com/watch?v=xNBvJm-rh50",
+    "thumbnail": "https://i.ytimg.com/vi/xNBvJm-rh50/hqdefault.jpg"
+  },
+  {
+    "video_id": "5kvU7ubWifA",
+    "type": "short",
+    "title": "I got a Happy Ghast!",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-06-20T19:17:16+00:00",
+    "url": "https://www.youtube.com/shorts/5kvU7ubWifA",
+    "thumbnail": "https://i.ytimg.com/vi/5kvU7ubWifA/hqdefault.jpg"
+  },
+  {
+    "video_id": "YnfCf2j6o84",
+    "type": "short",
+    "title": "The Most Satisfying Thing in My Minecraft World",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-06-13T19:00:28+00:00",
+    "url": "https://www.youtube.com/shorts/YnfCf2j6o84",
+    "thumbnail": "https://i.ytimg.com/vi/YnfCf2j6o84/hqdefault.jpg"
+  },
+  {
+    "video_id": "dTP9L7BqLi4",
+    "type": "short",
+    "title": "Unlimited Resources in Minecraft Create",
+    "channel_name": "Corvid Questing Co",
+    "channel_id": "UCNzvV5tcC8WSWTGTN209edg",
+    "published": "2025-06-11T19:00:30+00:00",
+    "url": "https://www.youtube.com/shorts/dTP9L7BqLi4",
+    "thumbnail": "https://i.ytimg.com/vi/dTP9L7BqLi4/hqdefault.jpg"
+  },
+  {
     "video_id": "AiUMGLcS0-I",
+    "type": "video",
     "title": "Minecraft's Oldest Challenge is Back... (The 404 Challenge)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1486,6 +2351,7 @@
   },
   {
     "video_id": "dVYjYVsMUo8",
+    "type": "video",
     "title": "Exploring Space in Better Minecraft Hardcore (Part 3)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1495,6 +2361,7 @@
   },
   {
     "video_id": "rCFH9TTq-WE",
+    "type": "video",
     "title": "I Survived The Aether in Better Minecraft Hardcore (Part 2)",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1504,6 +2371,7 @@
   },
   {
     "video_id": "UOgE0Ds53vs",
+    "type": "video",
     "title": "I Survived 100 Days in Better Minecraft Hardcore",
     "channel_name": "Murdo",
     "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
@@ -1512,75 +2380,33 @@
     "thumbnail": "https://i.ytimg.com/vi/UOgE0Ds53vs/hqdefault.jpg"
   },
   {
-    "video_id": "XnXlIwjWyzg",
-    "title": "Minecraft hardcore take 4",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-11-25T13:38:44+00:00",
-    "url": "https://www.youtube.com/watch?v=XnXlIwjWyzg",
-    "thumbnail": "https://i.ytimg.com/vi/XnXlIwjWyzg/hqdefault.jpg"
+    "video_id": "fQ18MYEdmjI",
+    "type": "short",
+    "title": "1,075 Stacks of Blackstone... #part3  #minecraft #superflatworld #superflat",
+    "channel_name": "Murdo",
+    "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
+    "published": "2024-12-28T18:27:06+00:00",
+    "url": "https://www.youtube.com/shorts/fQ18MYEdmjI",
+    "thumbnail": "https://i.ytimg.com/vi/fQ18MYEdmjI/hqdefault.jpg"
   },
   {
-    "video_id": "L7eSE8JDaWk",
-    "title": "Minecraft hardcore take 4",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-11-25T04:08:45+00:00",
-    "url": "https://www.youtube.com/watch?v=L7eSE8JDaWk",
-    "thumbnail": "https://i.ytimg.com/vi/L7eSE8JDaWk/hqdefault.jpg"
+    "video_id": "5vWEzKSg0hg",
+    "type": "short",
+    "title": "Megabuild material progress report #minecraft #superflatworld #superflat",
+    "channel_name": "Murdo",
+    "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
+    "published": "2024-12-21T22:10:52+00:00",
+    "url": "https://www.youtube.com/shorts/5vWEzKSg0hg",
+    "thumbnail": "https://i.ytimg.com/vi/5vWEzKSg0hg/hqdefault.jpg"
   },
   {
-    "video_id": "Mz9Q0zBR30A",
-    "title": "Minecraft hardcore take 3",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-11-24T03:00:14+00:00",
-    "url": "https://www.youtube.com/watch?v=Mz9Q0zBR30A",
-    "thumbnail": "https://i.ytimg.com/vi/Mz9Q0zBR30A/hqdefault.jpg"
-  },
-  {
-    "video_id": "BgYaXDgMSA0",
-    "title": "Minecaft hardcore Ep2",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-11-23T03:41:57+00:00",
-    "url": "https://www.youtube.com/watch?v=BgYaXDgMSA0",
-    "thumbnail": "https://i.ytimg.com/vi/BgYaXDgMSA0/hqdefault.jpg"
-  },
-  {
-    "video_id": "slQNcuGoqC0",
-    "title": "Minecraft with..Rules?",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-11-20T02:25:08+00:00",
-    "url": "https://www.youtube.com/watch?v=slQNcuGoqC0",
-    "thumbnail": "https://i.ytimg.com/vi/slQNcuGoqC0/hqdefault.jpg"
-  },
-  {
-    "video_id": "gzFQIL4a3F8",
-    "title": "Dark souls 3 live stream",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2024-09-10T21:15:50+00:00",
-    "url": "https://www.youtube.com/watch?v=gzFQIL4a3F8",
-    "thumbnail": "https://i.ytimg.com/vi/gzFQIL4a3F8/hqdefault.jpg"
-  },
-  {
-    "video_id": "64zoHtOBhYw",
-    "title": "Galaxyfuse Live Stream",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2021-09-18T01:47:19+00:00",
-    "url": "https://www.youtube.com/watch?v=64zoHtOBhYw",
-    "thumbnail": "https://i.ytimg.com/vi/64zoHtOBhYw/hqdefault.jpg"
-  },
-  {
-    "video_id": "-L7e_K7wT-c",
-    "title": "Galaxyfuse Live Stream (ep 2 lets see what i do now\"",
-    "channel_name": "Solace",
-    "channel_id": "UCrzHBVP7mhvSK47LzcHZ_jg",
-    "published": "2021-03-08T02:39:56+00:00",
-    "url": "https://www.youtube.com/watch?v=-L7e_K7wT-c",
-    "thumbnail": "https://i.ytimg.com/vi/-L7e_K7wT-c/hqdefault.jpg"
+    "video_id": "j-L04wdH6Ts",
+    "type": "short",
+    "title": "bad excuse for no uploads #minecraft #superflatworld #superflat",
+    "channel_name": "Murdo",
+    "channel_id": "UCMX9V6T_jEtPqyDYOrThuJw",
+    "published": "2024-12-15T13:43:42+00:00",
+    "url": "https://www.youtube.com/shorts/j-L04wdH6Ts",
+    "thumbnail": "https://i.ytimg.com/vi/j-L04wdH6Ts/hqdefault.jpg"
   }
 ]
